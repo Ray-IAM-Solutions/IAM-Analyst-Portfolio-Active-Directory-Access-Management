@@ -22,11 +22,11 @@ User Account Properties: <br/>
 <br />
 <br />
 Setting Up Initial Passwords and Requiring a Password Change at Next Logon:  <br/>
-<img src="https://i.imgur.com/mL480l5.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+First Logon Passwors Change For User<img src="https://i.imgur.com/mL480l5.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Wait for process to complete (may take some time):  <br/>
-<img src="https://i.imgur.com/JL945Ga.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+TTT:  <br/>
+<img src="https://i.imgur.com/s6S9RZk.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Sanitization complete:  <br/>

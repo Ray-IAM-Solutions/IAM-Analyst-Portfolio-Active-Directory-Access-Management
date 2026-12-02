@@ -22,10 +22,10 @@ User Account Properties: <br/>
 <br />
 <br />
 Setting Up Initial Passwords and Requiring a Password Change at Next Logon:  <br/>
-First Logon Passwors Change For User<img src="https://i.imgur.com/mL480l5.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/mL480l5.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-TTT:  <br/>
+First Logon Passwors Change For User:  <br/>
 <img src="https://i.imgur.com/s6S9RZk.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />

@@ -1,4 +1,4 @@
-### Hands-on Active Directory IAM lab using VirtualBox, Windows Server and Windows 10 to practise user and group management, authentication, Group Policy, and access control.
+### Practical implementation of enterprise IAM processes using Microsoft Active Directory, covering identity provisioning, access management, identity lifecycle management, and security governance.
 
 
 ## Environments Used 

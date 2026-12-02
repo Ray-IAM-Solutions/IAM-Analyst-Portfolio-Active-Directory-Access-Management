@@ -13,8 +13,8 @@ Create Departmental OUs: <br/>
 <img src="https://i.imgur.com/YDul2ln.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Select the disk:  <br/>
-<img src="https://i.imgur.com/tcTyMUE.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+User Provisioning:  <br/>
+<img src="https://i.imgur.com/eMjah8l.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Enter the number of passes: <br/>

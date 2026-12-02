@@ -33,8 +33,8 @@ Creating Departmental Security Groups:  <br/>
 <img src="https://i.imgur.com/XDijUfy.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Observe the wiped disk:  <br/>
-<img src="https://i.imgur.com/AeZkvFQ.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Adding Employee to the Respective Group:  <br/>
+<img src="blob:https://imgur.com/0a6c2746-dde5-4171-9594-a05c1045e054" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 
 <!--

@@ -1,4 +1,4 @@
-### Practical implementation of enterprise IAM processes using Microsoft Active Directory, covering identity provisioning, access management, identity lifecycle management, and security governance.
+### Identity Provisioning for Secure Business Operations and Enterprise Protection, focusing on user account creation and secure onboarding through Active Directory best practices.
 
 
 ## Environments Used 
@@ -9,7 +9,7 @@
 
 
 <p align="center">
-Launch the utility: <br/>
+Create Departmental OUs: <br/>
 <img src="https://i.imgur.com/62TgaWL.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />

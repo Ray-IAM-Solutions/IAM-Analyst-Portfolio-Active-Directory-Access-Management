@@ -34,7 +34,7 @@ Creating Departmental Security Groups:  <br/>
 <br />
 <br />
 Adding Employee to the Respective Security Group:  <br/>
-<img src="https://imgur.com/0a6c2746-dde5-4171-9594-a05c1045e054" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+<img src="https://i.imgur.com/TvYWPSX.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 </p>
 
 <!--

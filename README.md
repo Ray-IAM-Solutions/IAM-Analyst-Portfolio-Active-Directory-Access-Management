@@ -21,8 +21,8 @@ User Account Properties: <br/>
 <img src="https://i.imgur.com/y2Kj8aI.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Confirm your selection:  <br/>
-<img src="https://i.imgur.com/cdFHBiU.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Setting Up Initial Passwords and Requiring a Password Change at Next Logon:  <br/>
+<img src="https://i.imgur.com/mL480l5.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Wait for process to complete (may take some time):  <br/>

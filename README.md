@@ -29,8 +29,8 @@ First Logon Passwors Change For User:  <br/>
 <img src="https://i.imgur.com/s6S9RZk.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
-Sanitization complete:  <br/>
-<img src="https://i.imgur.com/K71yaM2.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
+Creating Departmental Security Groups:  <br/>
+<img src="https://i.imgur.com/XDijUfy.png" height="80%" width="80%" alt="Disk Sanitization Steps"/>
 <br />
 <br />
 Observe the wiped disk:  <br/>

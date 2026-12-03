@@ -1,4 +1,6 @@
-### Identity Provisioning for Secure Business Operations and Enterprise Protection: User Account Creation and Secure Onboarding Using Active Directory Best Practices
+# Identity Provisioning
+
+Identity Provisioning for Secure Business Operations and Enterprise Protection: User Account Creation and Secure Onboarding Using Active Directory Best Practices
 
 ## Program Walk-Through:
 

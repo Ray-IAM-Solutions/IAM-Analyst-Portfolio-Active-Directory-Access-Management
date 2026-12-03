@@ -1,9 +1,4 @@
-### Identity Provisioning for Secure Business Operations and Enterprise Protection, focusing on user account creation and secure onboarding through Active Directory best practices.
-
-
-## Environments Used 
-
-- <b>Windows Server 2019 and Windows 10</b>
+### Identity Provisioning for Secure Business Operations and Enterprise Protection: User Account Creation and Secure Onboarding Using Active Directory Best Practices
 
 ## Program Walk-Through:
 
